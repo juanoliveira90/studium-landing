@@ -1,36 +1,94 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Studium Landing
+
+Landing page for [Studium](https://github.com/juanoliveira90/studium), a study planning product focused on helping students organize schedules, study plans, notes, and progress in one place.
+
+## Stack
+
+- Next.js 16 App Router
+- React 19
+- TypeScript
+- Tailwind CSS 4
+- Lucide React icons
+- `next/font` with Commissioner and Cormorant Garamond
+- React Compiler enabled in `next.config.ts`
+
+## Project Structure
+
+```text
+src/
+  app/
+    components/
+      arguments.tsx   # Feature section with interactive preview image
+      footer.tsx      # Footer placeholder
+      hero.tsx        # Main landing hero
+      inShort.tsx     # Benefits summary section
+      topBar.tsx      # Header navigation
+    globals.css       # Tailwind import and theme font variables
+    layout.tsx        # Root metadata, fonts, and page shell
+    page.tsx          # Landing page composition
+public/
+  dashboard_preview.png
+  logo.png
+  notes_preview.png
+  schedule_preview.png
+  study-plan_preview.png
+```
 
 ## Getting Started
 
-First, run the development server:
+Install dependencies:
+
+```bash
+npm install
+```
+
+Run the development server:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Available Scripts
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run dev
+```
 
-## Learn More
+Starts the local Next.js development server.
 
-To learn more about Next.js, take a look at the following resources:
+```bash
+npm run build
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Creates a production build.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+```bash
+npm run start
+```
 
-## Deploy on Vercel
+Runs the production build locally. Run `npm run build` first.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+```bash
+npm run lint
+```
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Runs ESLint.
+
+## Editing Notes
+
+- Main page sections are composed in `src/app/page.tsx`.
+- Reusable landing sections live in `src/app/components`.
+- Static image assets live in `public` and are referenced from the site root, for example `/fake_dash.png`.
+- Global fonts are configured in `src/app/layout.tsx` and mapped to Tailwind theme variables in `src/app/globals.css`.
+- Keep styling mobile-first and follow the existing Tailwind class style.
+- This repository uses Next.js 16. Before changing Next-specific APIs or conventions, check the local docs under `node_modules/next/dist/docs/`.
+
+## Deployment
+
+The app can be deployed anywhere that supports Next.js. For Vercel, connect the repository and use the default Next.js build settings:
+
+- Install command: `npm install`
+- Build command: `npm run build`
+- Output: managed by Next.js
