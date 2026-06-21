@@ -26,7 +26,7 @@ export default function Hero()
       </div>
 
       {/* Preview */}
-      <div className="hidden lg:block flex-2 aspect-video overflow-hidden rounded-lg border border-stone-300 bg-white shadow-sm">
+      <div className="hidden xl:[@media_(min-aspect-ratio:16/9)]:block flex-2 aspect-video overflow-hidden rounded-lg border border-stone-300 bg-white shadow-sm">
         <img
           src="/dashboard_preview.png"
           alt="Studium dashboard preview"

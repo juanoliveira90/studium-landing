@@ -7,7 +7,7 @@ export default function TopBar()
           alt="Studium"
           className="h-16 w-16 md:ml-16 md:h-24 md:w-24"
         />
-        <ul className="hidden md:flex absolute left-1/2 -translate-x-1/2 items-center gap-8 font-medium">
+        <ul className="hidden lg:flex absolute left-1/2 -translate-x-1/2 items-center gap-8 font-medium">
           <li><a href="#">Home</a></li>
           <li><a href="#features">How it works?</a></li>
           <li><a href="#">Blog</a></li>

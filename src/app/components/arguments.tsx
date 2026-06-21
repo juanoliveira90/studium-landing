@@ -8,14 +8,14 @@ export default function Arguments()
   const currentPreview = hoveredFeature + ".png"
 
   return (
-    <div className="flex flex-col lg:flex-row px-4 py-7 md:mt-24 md:px-16 md:py-12 md:gap-12">
-      <div className="flex-1 md:ml-56">
+    <div className="flex flex-col lg:flex-row gap-6  px-4 py-7 lg:mt-24 lg:px-16 lg:py-12 lg:gap-12">
+      <div className="flex-1 lg:ml-56">
          {/* Eyebrow */}
         <p className="text-xs tracking-[0.2em] text-[#a08c5b] uppercase mb-3">
           Built for students.
         </p>
 
-        <h2 className="font-serif text-2xl max-w-xl md:text-6xl font-semibold leading-tight text-stone-800 mb-4 md:mb-6">
+        <h2 className="font-serif text-3xl max-w-xl md:text-6xl font-semibold leading-tight text-stone-800 mb-4 md:mb-6">
           Everything you need to stay on track.
         </h2>
         <p className="font-sans text-stone-600 text-base md:text-xl font-medium font-lg mb-8 md:mb-10">
@@ -79,7 +79,7 @@ export default function Arguments()
           <img
             src={currentPreview}
             alt="Studium Preview"
-            className="h-full w-auto object-cover transition-opacity duration-300"
+            className="h-full w-auto object-contain transition-opacity duration-300"
           />
         )}
       </div>
