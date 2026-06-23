@@ -16,9 +16,9 @@ export default function Hero()
         </p>
 
         <div className="flex flex-col sm:flex-row sm:items-center gap-4 md:gap-6">
-          <button className="border-2 border-solid rounded-lg py-4 px-8 bg-[#293828] text-neutral-50 cursor-pointer">
+          <a className="border-2 border-solid rounded-lg py-4 px-8 bg-[#293828] text-neutral-50" href="https://app.studium-web.com">
             Begin for free
-          </button>  
+          </a>  
           <a href="#features" className="cursor-pointer inline-flex items-center justify-center gap-2 text-sm">
             See how it works 
             <MoveRight className="h-4 w-4 translate-y-0.5"/></a>

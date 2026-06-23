@@ -20,7 +20,7 @@ export default function inShort()
         
         {/*Topics*/}
         <div className="flex flex-col items-center lg:flex-row lg:ml-52 gap-6">
-          <div className="flex flex-col items-center text-center mt-6 max-w-48 lg:ml-12 lg:mr-12">
+          <div className="flex flex-col items-center text-center max-w-48 lg:ml-12 lg:mr-12">
             <BookOpen size={48} className="mb-4 text-[#c0a882]"/>
             <h1 className="font-serif font-semibold text-xl">
               Clarity
